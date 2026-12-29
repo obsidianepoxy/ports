@@ -1,0 +1,3 @@
+ports
+*.o
+.DS_Store
